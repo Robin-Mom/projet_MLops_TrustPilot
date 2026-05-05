@@ -25,3 +25,6 @@ models/*
 !.vscode/settings.json
 .env
 .streamlit/secrets.toml
+
+#additional files
+questions.txt
